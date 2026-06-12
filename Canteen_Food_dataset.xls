@@ -1,0 +1,1001 @@
+Date	Food Item	Price	Quantity Sold	Time	Rating	Feedback	Total sales
+14-02-2025	Burger	40	5	Morning	0	No feedback	200
+10-04-2025	Coffee	30	15	Morning	4	good	450
+05-01-2025	Noodles	60	33	Afternoon	2	bad	1980
+30-03-2025	Pizza	100	45	Aftertoon	4	good	4500
+04-04-2025	Sandwich	50	5	Morning	1	not fresh	250
+16-03-2025	Coffee	30	5	Morning	1	not fresh	150
+04-03-2025	Coffee	30	40	Morning	4	good	1200
+06-02-2025	Pizza	100	23	Aftertoon	4	good	2300
+20-04-2025	Pizza	100	12	Aftertoon	2	bad	1200
+24-01-2025	Pizza	100	5	Aftertoon	4	good	500
+04-04-2025	Momos	35	22	Evening	5	excellent	770
+22-04-2025	Pizza	100	15	Aftertoon	2	bad	1500
+02-04-2025	Tea	10	5	Morning	4	good	50
+15-03-2025	Coffee	30	15	Morning	5	excellent	450
+20-01-2025	Coffee	30	16	Morning	4	good	480
+30-04-2025	Pizza	100	12	Aftertoon	5	excellent	1200
+18-04-2025	Tea	10	5	Morning	0	No feedback	50
+21-03-2025	Pizza	100	5	Aftertoon	5	excellent	500
+05-04-2025	Noodles	60	5	Afternoon	2	bad	300
+14-04-2025	Momos	35	15	Evening	0	No feedback	525
+03-01-2025	Samosa	15	5	Morning	2	bad	75
+11-04-2025	Tea	10	5	Morning	0	No feedback	50
+05-04-2025	Burger	40	14	Morning	0	No feedback	560
+05-01-2025	Samosa	15	16	Morning	2	bad	240
+26-01-2025	Samosa	15	15	Morning	5	excellent	225
+06-02-2025	Coffee	30	11	Morning	1	not fresh	330
+08-01-2025	Momos	35	5	Evening	1	not fresh	175
+12-03-2025	Samosa	15	16	Morning	2	bad	240
+07-03-2025	Pizza	100	12	Aftertoon	2	bad	1200
+08-02-2025	Noodles	60	32	Afternoon	4	good	1920
+15-03-2025	Burger	40	14	Morning	1	not fresh	560
+06-02-2025	Momos	35	33	Evening	1	not fresh	1155
+05-02-2025	Noodles	60	5	Afternoon	2	bad	300
+26-01-2025	Momos	35	15	Evening	4	good	525
+17-04-2025	Tea	10	5	Morning	0	No feedback	50
+05-01-2025	Sandwich	50	5	Morning	1	not fresh	250
+22-01-2025	Samosa	15	5	Morning	5	excellent	75
+18-04-2025	Samosa	15	16	Morning	2	bad	240
+27-04-2025	Coffee	30	15	Morning	1	not fresh	450
+06-02-2025	Samosa	15	26	Morning	2	bad	390
+22-02-2025	Noodles	60	16	Afternoon	4	good	960
+19-02-2025	Pizza	100	5	Aftertoon	4	good	500
+18-02-2025	Pizza	100	5	Aftertoon	5	excellent	500
+20-01-2025	Tea	10	5	Morning	0	No feedback	50
+20-03-2025	Samosa	15	50	Morning	2	bad	750
+25-04-2025	Tea	10	5	Morning	2	bad	50
+16-01-2025	Samosa	15	16	Morning	4	good	240
+18-04-2025	Tea	10	28	Morning	2	bad	280
+04-03-2025	Sandwich	50	45	Morning	0	No feedback	2250
+22-01-2025	Pizza	100	9	Aftertoon	2	bad	900
+28-02-2025	Coffee	30	15	Morning	2	bad	450
+02-02-2025	Sandwich	50	5	Morning	2	bad	250
+20-03-2025	Momos	35	5	Evening	4	good	175
+20-01-2025	Pizza	100	5	Aftertoon	1	not fresh	500
+16-02-2025	Noodles	60	5	Afternoon	0	No feedback	300
+23-03-2025	Tea	10	43	Morning	1	not fresh	430
+14-03-2025	Coffee	30	5	Morning	5	excellent	150
+16-01-2025	Sandwich	50	43	Morning	5	excellent	2150
+27-01-2025	Tea	10	6	Morning	4	good	60
+06-04-2025	Noodles	60	16	Afternoon	4	good	960
+11-02-2025	Sandwich	50	14	Morning	2	bad	700
+12-04-2025	Coffee	30	5	Morning	0	No feedback	150
+20-03-2025	Momos	35	15	Evening	5	excellent	525
+30-01-2025	Pizza	100	12	Aftertoon	1	not fresh	1200
+19-01-2025	Tea	10	5	Morning	4	good	50
+08-02-2025	Sandwich	50	5	Morning	1	not fresh	250
+15-01-2025	Tea	10	5	Morning	4	good	50
+04-04-2025	Coffee	30	5	Morning	4	good	150
+19-01-2025	Burger	40	35	Morning	2	bad	1400
+31-01-2025	Samosa	15	41	Morning	5	excellent	615
+22-03-2025	Sandwich	50	5	Morning	4	good	250
+07-02-2025	Sandwich	50	3	Morning	0	No feedback	150
+28-03-2025	Tea	10	34	Morning	2	bad	340
+27-01-2025	Pizza	100	5	Aftertoon	5	excellent	500
+01-05-2025	Coffee	30	29	Morning	0	No feedback	870
+29-01-2025	Pizza	100	12	Aftertoon	0	No feedback	1200
+15-04-2025	Coffee	30	15	Morning	2	bad	450
+04-04-2025	Samosa	15	21	Morning	5	excellent	315
+15-04-2025	Coffee	30	15	Morning	2	bad	450
+10-04-2025	Burger	40	5	Morning	5	excellent	200
+04-01-2025	Noodles	60	16	Afternoon	2	bad	960
+14-04-2025	Pizza	100	5	Aftertoon	2	bad	500
+06-02-2025	Coffee	30	5	Morning	5	excellent	150
+29-01-2025	Samosa	15	5	Morning	2	bad	75
+17-01-2025	Sandwich	50	5	Morning	4	good	250
+26-02-2025	Sandwich	50	14	Morning	5	excellent	700
+04-03-2025	Noodles	60	23	Afternoon	0	No feedback	1380
+05-04-2025	Burger	40	5	Morning	4	good	200
+07-04-2025	Noodles	60	14	Afternoon	2	bad	840
+04-03-2025	Coffee	30	2	Morning	2	bad	60
+24-01-2025	Coffee	30	5	Morning	1	not fresh	150
+18-03-2025	Momos	35	46	Evening	4	good	1610
+10-01-2025	Momos	35	8	Evening	1	not fresh	280
+10-03-2025	Burger	40	14	Morning	1	not fresh	560
+17-02-2025	Samosa	15	19	Morning	2	bad	285
+23-03-2025	Coffee	30	5	Morning	4	good	150
+15-01-2025	Noodles	60	15	Afternoon	4	good	900
+16-03-2025	Noodles	60	5	Afternoon	4	good	300
+05-04-2025	Pizza	100	12	Aftertoon	0	No feedback	1200
+08-03-2025	Sandwich	50	5	Morning	4	good	250
+04-03-2025	Burger	40	39	Morning	0	No feedback	1560
+08-04-2025	Noodles	60	16	Afternoon	4	good	960
+12-02-2025	Noodles	60	5	Afternoon	0	No feedback	300
+17-03-2025	Tea	10	5	Morning	2	bad	50
+20-04-2025	Momos	35	5	Evening	2	bad	175
+06-01-2025	Coffee	30	15	Morning	2	bad	450
+23-02-2025	Tea	10	16	Morning	2	bad	160
+25-03-2025	Samosa	15	17	Morning	1	not fresh	255
+05-04-2025	Tea	10	49	Morning	2	bad	490
+31-03-2025	Sandwich	50	5	Morning	4	good	250
+21-02-2025	Momos	35	43	Evening	2	bad	1505
+04-02-2025	Tea	10	14	Morning	4	good	140
+15-01-2025	Burger	40	32	Morning	0	No feedback	1280
+24-04-2025	Tea	10	14	Morning	4	good	140
+09-02-2025	Pizza	100	24	Aftertoon	2	bad	2400
+20-01-2025	Tea	10	5	Morning	4	good	50
+26-01-2025	Noodles	60	28	Afternoon	4	good	1680
+06-01-2025	Coffee	30	18	Morning	2	bad	540
+17-03-2025	Momos	35	15	Evening	0	No feedback	525
+06-02-2025	Pizza	100	36	Aftertoon	5	excellent	3600
+28-01-2025	Burger	40	21	Morning	4	good	840
+11-01-2025	Sandwich	50	13	Morning	2	bad	650
+07-04-2025	Tea	10	5	Morning	1	not fresh	50
+16-02-2025	Noodles	60	16	Afternoon	5	excellent	960
+04-04-2025	Coffee	30	5	Morning	4	good	150
+14-02-2025	Momos	35	5	Evening	5	excellent	175
+09-03-2025	Tea	10	14	Morning	2	bad	140
+20-04-2025	Coffee	30	5	Morning	2	bad	150
+07-04-2025	Burger	40	14	Morning	1	not fresh	560
+27-03-2025	Momos	35	5	Evening	4	good	175
+30-04-2025	Coffee	30	5	Morning	4	good	150
+03-04-2025	Coffee	30	5	Morning	2	bad	150
+12-04-2025	Burger	40	14	Morning	1	not fresh	560
+13-02-2025	Samosa	15	10	Morning	4	good	150
+23-02-2025	Sandwich	50	5	Morning	5	excellent	250
+05-03-2025	Pizza	100	5	Aftertoon	5	excellent	500
+04-04-2025	Pizza	100	5	Aftertoon	5	excellent	500
+10-04-2025	Coffee	30	5	Morning	4	good	150
+16-01-2025	Burger	40	23	Morning	2	bad	920
+11-01-2025	Pizza	100	12	Aftertoon	2	bad	1200
+18-04-2025	Tea	10	14	Morning	0	No feedback	140
+08-02-2025	Coffee	30	5	Morning	4	good	150
+26-04-2025	Sandwich	50	25	Morning	0	No feedback	1250
+18-01-2025	Noodles	60	5	Afternoon	2	bad	300
+08-03-2025	Samosa	15	16	Morning	4	good	240
+26-01-2025	Momos	35	15	Evening	5	excellent	525
+22-01-2025	Coffee	30	15	Morning	2	bad	450
+25-03-2025	Pizza	100	12	Aftertoon	0	No feedback	1200
+31-03-2025	Pizza	100	5	Aftertoon	4	good	500
+14-03-2025	Tea	10	6	Morning	2	bad	60
+16-02-2025	Burger	40	14	Morning	5	excellent	560
+28-04-2025	Samosa	15	16	Morning	4	good	240
+14-02-2025	Burger	40	5	Morning	1	not fresh	200
+22-03-2025	Momos	35	47	Evening	1	not fresh	1645
+15-04-2025	Noodles	60	16	Afternoon	2	bad	960
+23-04-2025	Coffee	30	15	Morning	2	bad	450
+15-04-2025	Pizza	100	5	Aftertoon	2	bad	500
+13-03-2025	Burger	40	14	Morning	4	good	560
+18-02-2025	Coffee	30	33	Morning	4	good	990
+09-03-2025	Momos	35	5	Evening	2	bad	175
+27-01-2025	Noodles	60	5	Afternoon	5	excellent	300
+03-02-2025	Momos	35	15	Evening	2	bad	525
+10-02-2025	Noodles	60	16	Afternoon	4	good	960
+18-01-2025	Tea	10	14	Morning	4	good	140
+04-04-2025	Coffee	30	15	Morning	1	not fresh	450
+16-01-2025	Burger	40	1	Morning	2	bad	40
+01-01-2025	Sandwich	50	14	Morning	2	bad	700
+13-01-2025	Samosa	15	5	Morning	0	No feedback	75
+06-01-2025	Burger	40	14	Morning	4	good	560
+01-04-2025	Tea	10	14	Morning	4	good	140
+18-03-2025	Momos	35	15	Evening	4	good	525
+22-01-2025	Pizza	100	12	Aftertoon	2	bad	1200
+28-03-2025	Coffee	30	15	Morning	1	not fresh	450
+17-01-2025	Sandwich	50	14	Morning	0	No feedback	700
+13-01-2025	Tea	10	14	Morning	4	good	140
+14-02-2025	Pizza	100	5	Aftertoon	4	good	500
+19-03-2025	Sandwich	50	14	Morning	0	No feedback	700
+10-04-2025	Tea	10	10	Morning	4	good	100
+24-03-2025	Noodles	60	42	Afternoon	5	excellent	2520
+28-03-2025	Noodles	60	21	Afternoon	4	good	1260
+16-03-2025	Samosa	15	16	Morning	0	No feedback	240
+09-03-2025	Noodles	60	16	Afternoon	2	bad	960
+16-04-2025	Tea	10	14	Morning	0	No feedback	140
+11-04-2025	Samosa	15	3	Morning	5	excellent	45
+15-02-2025	Tea	10	5	Morning	1	not fresh	50
+13-04-2025	Pizza	100	36	Aftertoon	1	not fresh	3600
+27-03-2025	Burger	40	14	Morning	4	good	560
+16-01-2025	Momos	35	5	Evening	5	excellent	175
+19-03-2025	Noodles	60	16	Afternoon	2	bad	960
+25-03-2025	Pizza	100	2	Aftertoon	1	not fresh	200
+01-04-2025	Samosa	15	5	Morning	2	bad	75
+11-02-2025	Tea	10	11	Morning	1	not fresh	110
+13-02-2025	Tea	10	14	Morning	4	good	140
+20-01-2025	Noodles	60	16	Afternoon	4	good	960
+21-04-2025	Momos	35	15	Evening	1	not fresh	525
+20-04-2025	Coffee	30	15	Morning	1	not fresh	450
+15-02-2025	Momos	35	5	Evening	1	not fresh	175
+11-04-2025	Burger	40	41	Morning	4	good	1640
+30-01-2025	Momos	35	5	Evening	4	good	175
+19-02-2025	Pizza	100	12	Aftertoon	0	No feedback	1200
+23-02-2025	Pizza	100	12	Aftertoon	4	good	1200
+08-03-2025	Tea	10	14	Morning	4	good	140
+04-02-2025	Noodles	60	16	Afternoon	1	not fresh	960
+10-04-2025	Samosa	15	7	Morning	2	bad	105
+27-02-2025	Coffee	30	15	Morning	2	bad	450
+31-03-2025	Sandwich	50	9	Morning	2	bad	450
+16-02-2025	Pizza	100	12	Aftertoon	2	bad	1200
+01-01-2025	Momos	35	5	Evening	4	good	175
+17-03-2025	Burger	40	14	Morning	4	good	560
+28-03-2025	Tea	10	6	Morning	2	bad	60
+24-02-2025	Coffee	30	5	Morning	1	not fresh	150
+07-01-2025	Noodles	60	16	Afternoon	2	bad	960
+16-04-2025	Noodles	60	5	Afternoon	0	No feedback	300
+04-04-2025	Burger	40	5	Morning	2	bad	200
+11-01-2025	Coffee	30	5	Morning	5	excellent	150
+27-01-2025	Noodles	60	5	Afternoon	2	bad	300
+19-01-2025	Samosa	15	16	Morning	2	bad	240
+03-04-2025	Samosa	15	16	Morning	2	bad	240
+03-04-2025	Coffee	30	5	Morning	5	excellent	150
+24-03-2025	Sandwich	50	14	Morning	4	good	700
+29-03-2025	Tea	10	46	Morning	1	not fresh	460
+22-03-2025	Sandwich	50	5	Morning	2	bad	250
+04-03-2025	Momos	35	46	Evening	2	bad	1610
+19-01-2025	Momos	35	15	Evening	4	good	525
+27-04-2025	Pizza	100	12	Aftertoon	1	not fresh	1200
+10-04-2025	Samosa	15	5	Morning	2	bad	75
+05-02-2025	Tea	10	5	Morning	1	not fresh	50
+22-02-2025	Sandwich	50	14	Morning	5	excellent	700
+26-04-2025	Momos	35	5	Evening	2	bad	175
+20-01-2025	Coffee	30	5	Morning	4	good	150
+23-02-2025	Sandwich	50	5	Morning	5	excellent	250
+13-03-2025	Burger	40	5	Morning	4	good	200
+25-01-2025	Burger	40	14	Morning	2	bad	560
+13-04-2025	Pizza	100	5	Aftertoon	4	good	500
+25-01-2025	Samosa	15	16	Morning	1	not fresh	240
+28-02-2025	Coffee	30	19	Morning	5	excellent	570
+03-01-2025	Samosa	15	5	Morning	1	not fresh	75
+15-02-2025	Pizza	100	5	Aftertoon	0	No feedback	500
+05-01-2025	Momos	35	43	Evening	4	good	1505
+04-01-2025	Tea	10	5	Morning	1	not fresh	50
+26-04-2025	Coffee	30	15	Morning	1	not fresh	450
+16-03-2025	Sandwich	50	15	Morning	4	good	750
+23-02-2025	Samosa	15	5	Morning	5	excellent	75
+24-03-2025	Pizza	100	12	Aftertoon	5	excellent	1200
+11-04-2025	Pizza	100	5	Aftertoon	2	bad	500
+29-01-2025	Momos	35	29	Evening	4	good	1015
+25-03-2025	Sandwich	50	14	Morning	1	not fresh	700
+10-02-2025	Burger	40	11	Morning	1	not fresh	440
+07-03-2025	Tea	10	5	Morning	4	good	50
+02-04-2025	Burger	40	5	Morning	4	good	200
+27-03-2025	Samosa	15	33	Morning	4	good	495
+20-01-2025	Pizza	100	5	Aftertoon	2	bad	500
+25-01-2025	Momos	35	5	Evening	4	good	175
+25-04-2025	Sandwich	50	5	Morning	4	good	250
+12-03-2025	Sandwich	50	14	Morning	1	not fresh	700
+18-04-2025	Noodles	60	5	Afternoon	0	No feedback	300
+18-03-2025	Samosa	15	13	Morning	5	excellent	195
+04-03-2025	Sandwich	50	5	Morning	2	bad	250
+10-04-2025	Noodles	60	16	Afternoon	2	bad	960
+02-03-2025	Sandwich	50	14	Morning	2	bad	700
+05-02-2025	Noodles	60	5	Afternoon	4	good	300
+26-03-2025	Samosa	15	5	Morning	5	excellent	75
+16-01-2025	Momos	35	5	Evening	5	excellent	175
+03-01-2025	Tea	10	14	Morning	2	bad	140
+14-02-2025	Samosa	15	5	Morning	4	good	75
+05-01-2025	Sandwich	50	5	Morning	0	No feedback	250
+18-02-2025	Noodles	60	16	Afternoon	0	No feedback	960
+24-04-2025	Burger	40	5	Morning	4	good	200
+20-02-2025	Sandwich	50	14	Morning	5	excellent	700
+11-01-2025	Tea	10	5	Morning	4	good	50
+07-02-2025	Coffee	30	5	Morning	2	bad	150
+19-01-2025	Noodles	60	5	Afternoon	5	excellent	300
+23-01-2025	Coffee	30	5	Morning	1	not fresh	150
+02-01-2025	Sandwich	50	26	Morning	4	good	1300
+13-03-2025	Sandwich	50	5	Morning	0	No feedback	250
+23-04-2025	Pizza	100	12	Aftertoon	2	bad	1200
+11-02-2025	Pizza	100	4	Aftertoon	0	No feedback	400
+04-04-2025	Tea	10	36	Morning	4	good	360
+14-04-2025	Tea	10	5	Morning	1	not fresh	50
+14-03-2025	Coffee	30	38	Morning	4	good	1140
+11-03-2025	Tea	10	14	Morning	2	bad	140
+02-04-2025	Tea	10	5	Morning	4	good	50
+28-03-2025	Sandwich	50	10	Morning	0	No feedback	500
+13-03-2025	Coffee	30	5	Morning	2	bad	150
+12-01-2025	Coffee	30	15	Morning	2	bad	450
+21-03-2025	Noodles	60	5	Afternoon	5	excellent	300
+07-02-2025	Tea	10	5	Morning	2	bad	50
+21-04-2025	Noodles	60	36	Afternoon	4	good	2160
+01-01-2025	Momos	35	5	Evening	4	good	175
+14-04-2025	Momos	35	5	Evening	1	not fresh	175
+11-01-2025	Noodles	60	16	Afternoon	4	good	960
+11-01-2025	Coffee	30	48	Morning	4	good	1440
+01-01-2025	Sandwich	50	20	Morning	1	not fresh	1000
+21-04-2025	Coffee	30	15	Morning	4	good	450
+07-02-2025	Burger	40	14	Morning	5	excellent	560
+10-01-2025	Coffee	30	15	Morning	4	good	450
+11-02-2025	Sandwich	50	14	Morning	2	bad	700
+02-03-2025	Coffee	30	5	Morning	2	bad	150
+24-01-2025	Samosa	15	5	Morning	2	bad	75
+17-04-2025	Sandwich	50	5	Morning	2	bad	250
+01-04-2025	Noodles	60	16	Afternoon	2	bad	960
+06-03-2025	Momos	35	35	Evening	2	bad	1225
+22-02-2025	Coffee	30	46	Morning	2	bad	1380
+15-02-2025	Sandwich	50	41	Morning	0	No feedback	2050
+01-04-2025	Momos	35	5	Evening	2	bad	175
+19-02-2025	Samosa	15	32	Morning	4	good	480
+25-03-2025	Pizza	100	12	Aftertoon	2	bad	1200
+18-03-2025	Momos	35	15	Evening	2	bad	525
+17-04-2025	Samosa	15	16	Morning	2	bad	240
+13-01-2025	Noodles	60	24	Afternoon	5	excellent	1440
+06-01-2025	Momos	35	15	Evening	2	bad	525
+21-02-2025	Tea	10	13	Morning	2	bad	130
+06-01-2025	Tea	10	16	Morning	4	good	160
+13-03-2025	Burger	40	14	Morning	5	excellent	560
+07-02-2025	Tea	10	5	Morning	0	No feedback	50
+14-04-2025	Coffee	30	15	Morning	2	bad	450
+04-02-2025	Pizza	100	5	Aftertoon	0	No feedback	500
+07-04-2025	Noodles	60	5	Afternoon	2	bad	300
+22-02-2025	Burger	40	14	Morning	2	bad	560
+19-03-2025	Coffee	30	15	Morning	1	not fresh	450
+01-03-2025	Sandwich	50	14	Morning	0	No feedback	700
+29-03-2025	Samosa	15	5	Morning	5	excellent	75
+20-01-2025	Noodles	60	16	Afternoon	0	No feedback	960
+27-04-2025	Coffee	30	5	Morning	2	bad	150
+27-01-2025	Pizza	100	31	Aftertoon	4	good	3100
+20-02-2025	Noodles	60	5	Afternoon	4	good	300
+14-01-2025	Tea	10	15	Morning	2	bad	150
+27-03-2025	Noodles	60	5	Afternoon	4	good	300
+14-04-2025	Pizza	100	12	Aftertoon	1	not fresh	1200
+22-04-2025	Tea	10	20	Morning	1	not fresh	200
+22-03-2025	Sandwich	50	14	Morning	4	good	700
+08-01-2025	Coffee	30	5	Morning	1	not fresh	150
+07-03-2025	Pizza	100	5	Aftertoon	2	bad	500
+28-01-2025	Sandwich	50	5	Morning	4	good	250
+19-04-2025	Coffee	30	5	Morning	2	bad	150
+28-04-2025	Momos	35	32	Evening	0	No feedback	1120
+06-03-2025	Momos	35	13	Evening	4	good	455
+11-03-2025	Momos	35	15	Evening	0	No feedback	525
+08-01-2025	Tea	10	14	Morning	0	No feedback	140
+26-01-2025	Tea	10	5	Morning	4	good	50
+21-04-2025	Sandwich	50	14	Morning	4	good	700
+20-03-2025	Burger	40	44	Morning	1	not fresh	1760
+30-01-2025	Coffee	30	15	Morning	4	good	450
+08-03-2025	Samosa	15	5	Morning	4	good	75
+29-01-2025	Burger	40	14	Morning	2	bad	560
+27-04-2025	Sandwich	50	14	Morning	2	bad	700
+16-04-2025	Pizza	100	4	Aftertoon	2	bad	400
+28-02-2025	Samosa	15	5	Morning	5	excellent	75
+19-04-2025	Tea	10	34	Morning	1	not fresh	340
+07-04-2025	Coffee	30	15	Morning	2	bad	450
+17-04-2025	Coffee	30	5	Morning	4	good	150
+30-03-2025	Sandwich	50	14	Morning	5	excellent	700
+17-02-2025	Coffee	30	15	Morning	5	excellent	450
+31-03-2025	Tea	10	14	Morning	2	bad	140
+23-01-2025	Pizza	100	7	Aftertoon	4	good	700
+27-04-2025	Coffee	30	30	Morning	2	bad	900
+17-02-2025	Burger	40	14	Morning	1	not fresh	560
+19-03-2025	Samosa	15	21	Morning	5	excellent	315
+10-04-2025	Coffee	30	13	Morning	2	bad	390
+27-01-2025	Burger	40	35	Morning	0	No feedback	1400
+07-04-2025	Coffee	30	15	Morning	2	bad	450
+23-04-2025	Noodles	60	16	Afternoon	4	good	960
+07-02-2025	Noodles	60	3	Afternoon	0	No feedback	180
+17-02-2025	Coffee	30	15	Morning	5	excellent	450
+26-02-2025	Pizza	100	5	Aftertoon	5	excellent	500
+10-04-2025	Momos	35	34	Evening	0	No feedback	1190
+12-03-2025	Samosa	15	5	Morning	2	bad	75
+03-01-2025	Noodles	60	16	Afternoon	2	bad	960
+01-04-2025	Noodles	60	16	Afternoon	2	bad	960
+15-01-2025	Pizza	100	12	Aftertoon	5	excellent	1200
+08-04-2025	Pizza	100	12	Aftertoon	2	bad	1200
+28-03-2025	Noodles	60	29	Afternoon	2	bad	1740
+21-03-2025	Momos	35	48	Evening	1	not fresh	1680
+02-02-2025	Pizza	100	12	Aftertoon	5	excellent	1200
+26-03-2025	Noodles	60	5	Afternoon	2	bad	300
+22-03-2025	Noodles	60	23	Afternoon	4	good	1380
+17-02-2025	Tea	10	5	Morning	0	No feedback	50
+15-02-2025	Coffee	30	5	Morning	2	bad	150
+29-01-2025	Noodles	60	16	Afternoon	4	good	960
+03-04-2025	Momos	35	26	Evening	5	excellent	910
+24-03-2025	Samosa	15	16	Morning	4	good	240
+24-04-2025	Burger	40	14	Morning	5	excellent	560
+16-04-2025	Noodles	60	30	Afternoon	4	good	1800
+15-04-2025	Tea	10	8	Morning	4	good	80
+16-02-2025	Momos	35	15	Evening	4	good	525
+02-02-2025	Pizza	100	5	Aftertoon	2	bad	500
+23-02-2025	Burger	40	5	Morning	0	No feedback	200
+18-01-2025	Coffee	30	26	Morning	4	good	780
+03-01-2025	Coffee	30	43	Morning	4	good	1290
+16-02-2025	Tea	10	15	Morning	1	not fresh	150
+18-02-2025	Samosa	15	16	Morning	2	bad	240
+09-01-2025	Burger	40	14	Morning	1	not fresh	560
+11-03-2025	Burger	40	5	Morning	5	excellent	200
+07-03-2025	Sandwich	50	5	Morning	5	excellent	250
+01-01-2025	Tea	10	5	Morning	2	bad	50
+18-02-2025	Burger	40	14	Morning	0	No feedback	560
+05-04-2025	Noodles	60	16	Afternoon	0	No feedback	960
+10-03-2025	Momos	35	15	Evening	1	not fresh	525
+05-02-2025	Sandwich	50	5	Morning	4	good	250
+25-03-2025	Tea	10	5	Morning	0	No feedback	50
+01-02-2025	Tea	10	14	Morning	4	good	140
+23-02-2025	Samosa	15	5	Morning	5	excellent	75
+02-03-2025	Noodles	60	5	Afternoon	2	bad	300
+05-04-2025	Momos	35	5	Evening	2	bad	175
+15-03-2025	Tea	10	14	Morning	1	not fresh	140
+21-01-2025	Momos	35	7	Evening	4	good	245
+03-01-2025	Samosa	15	16	Morning	4	good	240
+13-02-2025	Samosa	15	16	Morning	1	not fresh	240
+02-04-2025	Samosa	15	5	Morning	2	bad	75
+17-03-2025	Tea	10	5	Morning	5	excellent	50
+30-03-2025	Coffee	30	15	Morning	2	bad	450
+29-01-2025	Samosa	15	41	Morning	2	bad	615
+01-01-2025	Coffee	30	5	Morning	2	bad	150
+18-02-2025	Noodles	60	5	Afternoon	2	bad	300
+14-02-2025	Samosa	15	17	Morning	4	good	255
+24-03-2025	Coffee	30	15	Morning	2	bad	450
+15-02-2025	Samosa	15	5	Morning	0	No feedback	75
+25-02-2025	Tea	10	35	Morning	0	No feedback	350
+10-02-2025	Noodles	60	4	Afternoon	1	not fresh	240
+20-02-2025	Tea	10	11	Morning	2	bad	110
+15-02-2025	Coffee	30	5	Morning	4	good	150
+05-02-2025	Pizza	100	15	Aftertoon	4	good	1500
+06-04-2025	Sandwich	50	38	Morning	2	bad	1900
+01-04-2025	Noodles	60	5	Afternoon	2	bad	300
+18-02-2025	Coffee	30	5	Morning	2	bad	150
+27-01-2025	Burger	40	29	Morning	4	good	1160
+19-02-2025	Coffee	30	5	Morning	4	good	150
+09-03-2025	Samosa	15	5	Morning	0	No feedback	75
+16-04-2025	Coffee	30	5	Morning	1	not fresh	150
+18-04-2025	Burger	40	5	Morning	1	not fresh	200
+27-01-2025	Noodles	60	33	Afternoon	2	bad	1980
+13-02-2025	Noodles	60	9	Afternoon	2	bad	540
+25-01-2025	Tea	10	14	Morning	4	good	140
+12-01-2025	Momos	35	15	Evening	1	not fresh	525
+02-04-2025	Sandwich	50	14	Morning	4	good	700
+25-02-2025	Tea	10	5	Morning	4	good	50
+20-02-2025	Sandwich	50	5	Morning	2	bad	250
+26-04-2025	Momos	35	5	Evening	0	No feedback	175
+09-01-2025	Noodles	60	16	Afternoon	1	not fresh	960
+26-01-2025	Sandwich	50	5	Morning	5	excellent	250
+23-03-2025	Pizza	100	8	Aftertoon	5	excellent	800
+28-01-2025	Pizza	100	5	Aftertoon	1	not fresh	500
+26-01-2025	Tea	10	5	Morning	0	No feedback	50
+26-04-2025	Noodles	60	16	Afternoon	4	good	960
+21-02-2025	Pizza	100	5	Aftertoon	1	not fresh	500
+26-03-2025	Tea	10	14	Morning	0	No feedback	140
+28-02-2025	Tea	10	5	Morning	1	not fresh	50
+09-01-2025	Noodles	60	5	Afternoon	2	bad	300
+24-03-2025	Momos	35	5	Evening	2	bad	175
+13-03-2025	Burger	40	39	Morning	0	No feedback	1560
+14-04-2025	Pizza	100	47	Aftertoon	4	good	4700
+07-02-2025	Coffee	30	5	Morning	2	bad	150
+07-02-2025	Samosa	15	5	Morning	0	No feedback	75
+08-03-2025	Coffee	30	34	Morning	2	bad	1020
+19-01-2025	Burger	40	5	Morning	4	good	200
+02-03-2025	Tea	10	33	Morning	2	bad	330
+02-02-2025	Noodles	60	7	Afternoon	2	bad	420
+02-04-2025	Momos	35	5	Evening	4	good	175
+08-02-2025	Noodles	60	16	Afternoon	0	No feedback	960
+26-03-2025	Coffee	30	15	Morning	4	good	450
+08-03-2025	Noodles	60	5	Afternoon	2	bad	300
+07-01-2025	Noodles	60	5	Afternoon	4	good	300
+22-04-2025	Pizza	100	5	Aftertoon	5	excellent	500
+02-04-2025	Pizza	100	12	Aftertoon	2	bad	1200
+26-03-2025	Sandwich	50	14	Morning	0	No feedback	700
+14-02-2025	Momos	35	15	Evening	2	bad	525
+13-04-2025	Tea	10	5	Morning	2	bad	50
+26-03-2025	Momos	35	15	Evening	5	excellent	525
+08-03-2025	Momos	35	5	Evening	5	excellent	175
+16-03-2025	Sandwich	50	14	Morning	4	good	700
+29-03-2025	Burger	40	19	Morning	0	No feedback	760
+13-01-2025	Momos	35	1	Evening	5	excellent	35
+04-04-2025	Pizza	100	12	Aftertoon	2	bad	1200
+07-01-2025	Noodles	60	5	Afternoon	4	good	300
+04-02-2025	Tea	10	14	Morning	0	No feedback	140
+29-03-2025	Burger	40	5	Morning	2	bad	200
+26-04-2025	Samosa	15	39	Morning	4	good	585
+01-04-2025	Sandwich	50	48	Morning	1	not fresh	2400
+23-02-2025	Tea	10	4	Morning	1	not fresh	40
+13-02-2025	Coffee	30	5	Morning	4	good	150
+04-04-2025	Burger	40	5	Morning	1	not fresh	200
+23-03-2025	Noodles	60	46	Afternoon	2	bad	2760
+30-03-2025	Tea	10	14	Morning	4	good	140
+31-01-2025	Sandwich	50	14	Morning	2	bad	700
+06-04-2025	Pizza	100	5	Aftertoon	2	bad	500
+06-01-2025	Tea	10	40	Morning	1	not fresh	400
+29-04-2025	Burger	40	5	Morning	2	bad	200
+21-03-2025	Coffee	30	22	Morning	2	bad	660
+20-03-2025	Samosa	15	3	Morning	4	good	45
+25-01-2025	Pizza	100	5	Aftertoon	4	good	500
+15-04-2025	Coffee	30	15	Morning	2	bad	450
+18-04-2025	Tea	10	5	Morning	2	bad	50
+06-02-2025	Burger	40	14	Morning	5	excellent	560
+01-03-2025	Samosa	15	16	Morning	1	not fresh	240
+24-02-2025	Burger	40	14	Morning	2	bad	560
+19-02-2025	Momos	35	37	Evening	1	not fresh	1295
+05-02-2025	Pizza	100	12	Aftertoon	4	good	1200
+04-01-2025	Momos	35	15	Evening	0	No feedback	525
+13-03-2025	Tea	10	14	Morning	2	bad	140
+30-04-2025	Coffee	30	5	Morning	0	No feedback	150
+29-01-2025	Coffee	30	34	Morning	4	good	1020
+05-03-2025	Samosa	15	16	Morning	5	excellent	240
+08-04-2025	Pizza	100	12	Aftertoon	4	good	1200
+29-04-2025	Pizza	100	5	Aftertoon	2	bad	500
+05-01-2025	Noodles	60	17	Afternoon	4	good	1020
+16-03-2025	Momos	35	30	Evening	1	not fresh	1050
+11-01-2025	Samosa	15	26	Morning	1	not fresh	390
+09-04-2025	Noodles	60	16	Afternoon	5	excellent	960
+13-04-2025	Sandwich	50	14	Morning	1	not fresh	700
+30-03-2025	Noodles	60	16	Afternoon	5	excellent	960
+02-02-2025	Pizza	100	5	Aftertoon	1	not fresh	500
+01-02-2025	Burger	40	5	Morning	1	not fresh	200
+12-03-2025	Sandwich	50	5	Morning	5	excellent	250
+27-04-2025	Noodles	60	16	Afternoon	2	bad	960
+22-04-2025	Momos	35	10	Evening	5	excellent	350
+06-04-2025	Samosa	15	5	Morning	0	No feedback	75
+17-04-2025	Noodles	60	41	Afternoon	1	not fresh	2460
+13-04-2025	Tea	10	33	Morning	1	not fresh	330
+14-01-2025	Sandwich	50	14	Morning	2	bad	700
+13-04-2025	Noodles	60	45	Afternoon	2	bad	2700
+05-04-2025	Coffee	30	15	Morning	2	bad	450
+25-02-2025	Noodles	60	16	Afternoon	0	No feedback	960
+18-03-2025	Tea	10	14	Morning	4	good	140
+21-01-2025	Burger	40	27	Morning	4	good	1080
+28-04-2025	Samosa	15	16	Morning	2	bad	240
+20-03-2025	Momos	35	48	Evening	0	No feedback	1680
+16-01-2025	Momos	35	16	Evening	5	excellent	560
+27-04-2025	Coffee	30	15	Morning	2	bad	450
+18-02-2025	Sandwich	50	35	Morning	1	not fresh	1750
+10-03-2025	Sandwich	50	14	Morning	5	excellent	700
+24-01-2025	Burger	40	5	Morning	2	bad	200
+21-04-2025	Momos	35	15	Evening	5	excellent	525
+23-01-2025	Momos	35	5	Evening	1	not fresh	175
+21-03-2025	Samosa	15	5	Morning	4	good	75
+22-04-2025	Coffee	30	5	Morning	0	No feedback	150
+26-03-2025	Noodles	60	5	Afternoon	4	good	300
+16-03-2025	Samosa	15	9	Morning	2	bad	135
+31-03-2025	Momos	35	5	Evening	4	good	175
+12-03-2025	Momos	35	15	Evening	1	not fresh	525
+17-04-2025	Burger	40	5	Morning	5	excellent	200
+28-02-2025	Burger	40	14	Morning	4	good	560
+23-04-2025	Sandwich	50	5	Morning	5	excellent	250
+11-04-2025	Momos	35	5	Evening	1	not fresh	175
+28-02-2025	Tea	10	5	Morning	2	bad	50
+16-02-2025	Samosa	15	16	Morning	4	good	240
+08-04-2025	Samosa	15	6	Morning	4	good	90
+04-04-2025	Samosa	15	36	Morning	4	good	540
+01-02-2025	Coffee	30	30	Morning	0	No feedback	900
+15-02-2025	Tea	10	14	Morning	2	bad	140
+09-03-2025	Samosa	15	23	Morning	2	bad	345
+13-03-2025	Sandwich	50	18	Morning	5	excellent	900
+01-04-2025	Momos	35	5	Evening	4	good	175
+03-03-2025	Burger	40	46	Morning	5	excellent	1840
+04-01-2025	Pizza	100	12	Aftertoon	4	good	1200
+10-02-2025	Samosa	15	28	Morning	2	bad	420
+19-01-2025	Sandwich	50	14	Morning	4	good	700
+28-01-2025	Noodles	60	16	Afternoon	4	good	960
+09-02-2025	Samosa	15	46	Morning	4	good	690
+04-02-2025	Coffee	30	15	Morning	4	good	450
+12-04-2025	Sandwich	50	5	Morning	0	No feedback	250
+29-03-2025	Burger	40	5	Morning	0	No feedback	200
+05-01-2025	Samosa	15	16	Morning	5	excellent	240
+31-03-2025	Noodles	60	50	Afternoon	4	good	3000
+27-01-2025	Burger	40	5	Morning	2	bad	200
+03-04-2025	Samosa	15	16	Morning	4	good	240
+11-02-2025	Sandwich	50	14	Morning	0	No feedback	700
+04-02-2025	Samosa	15	16	Morning	2	bad	240
+18-04-2025	Coffee	30	15	Morning	0	No feedback	450
+06-01-2025	Burger	40	14	Morning	5	excellent	560
+23-03-2025	Sandwich	50	24	Morning	0	No feedback	1200
+07-04-2025	Noodles	60	5	Afternoon	2	bad	300
+08-02-2025	Coffee	30	36	Morning	2	bad	1080
+24-03-2025	Momos	35	2	Evening	2	bad	70
+28-04-2025	Samosa	15	5	Morning	0	No feedback	75
+02-02-2025	Sandwich	50	24	Morning	2	bad	1200
+16-03-2025	Noodles	60	16	Afternoon	4	good	960
+12-02-2025	Momos	35	5	Evening	2	bad	175
+10-04-2025	Momos	35	39	Evening	2	bad	1365
+03-03-2025	Sandwich	50	5	Morning	4	good	250
+10-02-2025	Samosa	15	16	Morning	0	No feedback	240
+04-03-2025	Noodles	60	44	Afternoon	2	bad	2640
+14-01-2025	Coffee	30	15	Morning	1	not fresh	450
+07-03-2025	Momos	35	15	Evening	4	good	525
+30-03-2025	Sandwich	50	14	Morning	5	excellent	700
+25-03-2025	Sandwich	50	9	Morning	2	bad	450
+21-02-2025	Tea	10	35	Morning	2	bad	350
+14-02-2025	Momos	35	15	Evening	4	good	525
+11-04-2025	Sandwich	50	5	Morning	5	excellent	250
+17-04-2025	Sandwich	50	5	Morning	4	good	250
+02-02-2025	Tea	10	14	Morning	2	bad	140
+08-02-2025	Burger	40	5	Morning	5	excellent	200
+22-03-2025	Burger	40	2	Morning	4	good	80
+27-01-2025	Coffee	30	15	Morning	0	No feedback	450
+19-02-2025	Samosa	15	49	Morning	4	good	735
+22-03-2025	Coffee	30	5	Morning	5	excellent	150
+08-02-2025	Momos	35	15	Evening	2	bad	525
+10-02-2025	Noodles	60	36	Afternoon	1	not fresh	2160
+17-03-2025	Pizza	100	12	Aftertoon	5	excellent	1200
+05-03-2025	Momos	35	50	Evening	0	No feedback	1750
+10-04-2025	Coffee	30	10	Morning	2	bad	300
+24-03-2025	Tea	10	14	Morning	2	bad	140
+09-02-2025	Sandwich	50	5	Morning	4	good	250
+23-01-2025	Tea	10	7	Morning	4	good	70
+01-01-2025	Samosa	15	16	Morning	4	good	240
+05-02-2025	Pizza	100	29	Aftertoon	0	No feedback	2900
+12-02-2025	Pizza	100	5	Aftertoon	1	not fresh	500
+28-04-2025	Tea	10	14	Morning	5	excellent	140
+18-03-2025	Pizza	100	5	Aftertoon	0	No feedback	500
+02-03-2025	Coffee	30	28	Morning	2	bad	840
+28-03-2025	Pizza	100	33	Aftertoon	5	excellent	3300
+22-04-2025	Pizza	100	12	Aftertoon	0	No feedback	1200
+20-03-2025	Samosa	15	16	Morning	2	bad	240
+29-01-2025	Tea	10	33	Morning	4	good	330
+16-03-2025	Tea	10	14	Morning	4	good	140
+20-01-2025	Tea	10	5	Morning	0	No feedback	50
+25-01-2025	Noodles	60	16	Afternoon	4	good	960
+06-01-2025	Sandwich	50	13	Morning	2	bad	650
+03-01-2025	Pizza	100	12	Aftertoon	5	excellent	1200
+18-01-2025	Noodles	60	16	Afternoon	1	not fresh	960
+29-03-2025	Sandwich	50	48	Morning	2	bad	2400
+13-02-2025	Noodles	60	5	Afternoon	1	not fresh	300
+16-02-2025	Samosa	15	16	Morning	5	excellent	240
+10-01-2025	Burger	40	5	Morning	1	not fresh	200
+24-03-2025	Sandwich	50	22	Morning	0	No feedback	1100
+22-03-2025	Momos	35	5	Evening	0	No feedback	175
+10-04-2025	Tea	10	5	Morning	1	not fresh	50
+11-01-2025	Noodles	60	16	Afternoon	5	excellent	960
+02-03-2025	Momos	35	5	Evening	2	bad	175
+08-03-2025	Burger	40	6	Morning	4	good	240
+22-02-2025	Coffee	30	11	Morning	2	bad	330
+02-03-2025	Momos	35	15	Evening	1	not fresh	525
+09-04-2025	Samosa	15	11	Morning	2	bad	165
+24-01-2025	Tea	10	14	Morning	5	excellent	140
+25-03-2025	Pizza	100	12	Aftertoon	4	good	1200
+16-02-2025	Momos	35	5	Evening	2	bad	175
+11-01-2025	Pizza	100	12	Aftertoon	4	good	1200
+17-03-2025	Sandwich	50	14	Morning	0	No feedback	700
+02-01-2025	Tea	10	5	Morning	2	bad	50
+27-02-2025	Pizza	100	36	Aftertoon	5	excellent	3600
+11-02-2025	Tea	10	10	Morning	0	No feedback	100
+20-01-2025	Sandwich	50	5	Morning	2	bad	250
+24-03-2025	Noodles	60	5	Afternoon	2	bad	300
+28-04-2025	Samosa	15	45	Morning	5	excellent	675
+06-02-2025	Coffee	30	4	Morning	5	excellent	120
+16-01-2025	Burger	40	40	Morning	5	excellent	1600
+24-02-2025	Momos	35	5	Evening	1	not fresh	175
+06-04-2025	Noodles	60	46	Afternoon	4	good	2760
+17-02-2025	Samosa	15	5	Morning	1	not fresh	75
+07-02-2025	Pizza	100	12	Aftertoon	1	not fresh	1200
+01-02-2025	Burger	40	5	Morning	4	good	200
+14-04-2025	Noodles	60	1	Afternoon	5	excellent	60
+23-01-2025	Pizza	100	5	Aftertoon	2	bad	500
+13-03-2025	Noodles	60	16	Afternoon	2	bad	960
+19-04-2025	Tea	10	22	Morning	2	bad	220
+06-04-2025	Momos	35	5	Evening	2	bad	175
+08-04-2025	Burger	40	14	Morning	2	bad	560
+10-04-2025	Coffee	30	5	Morning	2	bad	150
+04-03-2025	Noodles	60	14	Afternoon	0	No feedback	840
+02-03-2025	Burger	40	5	Morning	2	bad	200
+14-04-2025	Pizza	100	12	Aftertoon	2	bad	1200
+28-01-2025	Burger	40	5	Morning	2	bad	200
+02-03-2025	Tea	10	42	Morning	4	good	420
+11-01-2025	Samosa	15	16	Morning	2	bad	240
+27-03-2025	Pizza	100	35	Aftertoon	2	bad	3500
+15-02-2025	Pizza	100	5	Aftertoon	2	bad	500
+19-01-2025	Sandwich	50	14	Morning	2	bad	700
+27-03-2025	Tea	10	5	Morning	2	bad	50
+25-02-2025	Tea	10	5	Morning	2	bad	50
+12-03-2025	Sandwich	50	14	Morning	5	excellent	700
+23-03-2025	Coffee	30	40	Morning	2	bad	1200
+05-02-2025	Noodles	60	15	Afternoon	5	excellent	900
+10-03-2025	Noodles	60	5	Afternoon	0	No feedback	300
+28-01-2025	Samosa	15	12	Morning	0	No feedback	180
+10-04-2025	Coffee	30	15	Morning	5	excellent	450
+10-02-2025	Tea	10	5	Morning	2	bad	50
+03-03-2025	Momos	35	15	Evening	0	No feedback	525
+17-03-2025	Tea	10	5	Morning	2	bad	50
+16-01-2025	Noodles	60	16	Afternoon	2	bad	960
+14-04-2025	Noodles	60	16	Afternoon	4	good	960
+03-02-2025	Samosa	15	16	Morning	4	good	240
+06-02-2025	Coffee	30	5	Morning	1	not fresh	150
+09-02-2025	Coffee	30	15	Morning	2	bad	450
+04-02-2025	Burger	40	31	Morning	0	No feedback	1240
+07-01-2025	Coffee	30	15	Morning	1	not fresh	450
+11-02-2025	Pizza	100	48	Aftertoon	5	excellent	4800
+01-01-2025	Coffee	30	38	Morning	1	not fresh	1140
+22-04-2025	Pizza	100	25	Aftertoon	1	not fresh	2500
+08-02-2025	Momos	35	5	Evening	2	bad	175
+13-02-2025	Momos	35	10	Evening	2	bad	350
+09-03-2025	Pizza	100	5	Aftertoon	4	good	500
+05-02-2025	Noodles	60	4	Afternoon	2	bad	240
+25-04-2025	Noodles	60	11	Afternoon	0	No feedback	660
+01-01-2025	Tea	10	5	Morning	0	No feedback	50
+22-02-2025	Momos	35	5	Evening	4	good	175
+28-01-2025	Noodles	60	5	Afternoon	4	good	300
+08-04-2025	Pizza	100	12	Aftertoon	4	good	1200
+24-04-2025	Noodles	60	16	Afternoon	5	excellent	960
+24-02-2025	Coffee	30	38	Morning	2	bad	1140
+05-02-2025	Pizza	100	5	Aftertoon	5	excellent	500
+21-01-2025	Noodles	60	27	Afternoon	0	No feedback	1620
+07-04-2025	Burger	40	14	Morning	5	excellent	560
+26-04-2025	Pizza	100	12	Aftertoon	4	good	1200
+15-04-2025	Burger	40	14	Morning	2	bad	560
+13-03-2025	Tea	10	14	Morning	2	bad	140
+13-03-2025	Coffee	30	15	Morning	2	bad	450
+03-04-2025	Samosa	15	27	Morning	5	excellent	405
+05-03-2025	Coffee	30	6	Morning	0	No feedback	180
+04-02-2025	Sandwich	50	3	Morning	2	bad	150
+18-04-2025	Momos	35	5	Evening	1	not fresh	175
+17-02-2025	Sandwich	50	5	Morning	5	excellent	250
+27-04-2025	Noodles	60	45	Afternoon	0	No feedback	2700
+22-04-2025	Sandwich	50	5	Morning	0	No feedback	250
+06-02-2025	Tea	10	49	Morning	1	not fresh	490
+24-03-2025	Momos	35	40	Evening	1	not fresh	1400
+09-03-2025	Tea	10	18	Morning	4	good	180
+13-03-2025	Samosa	15	34	Morning	4	good	510
+25-03-2025	Burger	40	14	Morning	1	not fresh	560
+24-04-2025	Pizza	100	5	Aftertoon	0	No feedback	500
+13-01-2025	Coffee	30	6	Morning	4	good	180
+27-04-2025	Samosa	15	16	Morning	4	good	240
+05-02-2025	Coffee	30	5	Morning	2	bad	150
+10-01-2025	Tea	10	5	Morning	2	bad	50
+24-02-2025	Coffee	30	15	Morning	4	good	450
+03-03-2025	Tea	10	49	Morning	4	good	490
+18-01-2025	Burger	40	5	Morning	2	bad	200
+18-03-2025	Tea	10	5	Morning	4	good	50
+30-01-2025	Noodles	60	47	Afternoon	4	good	2820
+06-02-2025	Tea	10	27	Morning	5	excellent	270
+28-03-2025	Tea	10	14	Morning	0	No feedback	140
+02-04-2025	Samosa	15	16	Morning	2	bad	240
+09-03-2025	Pizza	100	30	Aftertoon	2	bad	3000
+30-04-2025	Noodles	60	16	Afternoon	4	good	960
+16-02-2025	Sandwich	50	5	Morning	1	not fresh	250
+08-04-2025	Tea	10	14	Morning	4	good	140
+21-04-2025	Pizza	100	5	Aftertoon	0	No feedback	500
+13-03-2025	Tea	10	14	Morning	5	excellent	140
+18-03-2025	Sandwich	50	5	Morning	4	good	250
+11-02-2025	Momos	35	5	Evening	5	excellent	175
+03-02-2025	Noodles	60	16	Afternoon	2	bad	960
+27-04-2025	Noodles	60	5	Afternoon	5	excellent	300
+22-01-2025	Tea	10	5	Morning	2	bad	50
+12-03-2025	Tea	10	44	Morning	2	bad	440
+22-01-2025	Tea	10	5	Morning	1	not fresh	50
+10-04-2025	Burger	40	4	Morning	1	not fresh	160
+13-04-2025	Burger	40	5	Morning	2	bad	200
+12-04-2025	Coffee	30	15	Morning	4	good	450
+25-04-2025	Sandwich	50	5	Morning	1	not fresh	250
+17-02-2025	Tea	10	14	Morning	4	good	140
+16-02-2025	Tea	10	5	Morning	4	good	50
+03-01-2025	Coffee	30	15	Morning	5	excellent	450
+08-02-2025	Coffee	30	15	Morning	2	bad	450
+05-03-2025	Samosa	15	16	Morning	2	bad	240
+25-04-2025	Samosa	15	16	Morning	4	good	240
+05-04-2025	Burger	40	5	Morning	2	bad	200
+08-02-2025	Burger	40	14	Morning	2	bad	560
+04-03-2025	Pizza	100	12	Aftertoon	0	No feedback	1200
+05-02-2025	Momos	35	5	Evening	2	bad	175
+11-03-2025	Momos	35	15	Evening	4	good	525
+12-02-2025	Momos	35	22	Evening	2	bad	770
+21-03-2025	Tea	10	14	Morning	4	good	140
+10-02-2025	Burger	40	14	Morning	4	good	560
+15-02-2025	Noodles	60	5	Afternoon	0	No feedback	300
+31-01-2025	Pizza	100	5	Aftertoon	2	bad	500
+17-01-2025	Pizza	100	31	Aftertoon	5	excellent	3100
+28-03-2025	Pizza	100	12	Aftertoon	4	good	1200
+14-04-2025	Noodles	60	5	Afternoon	4	good	300
+06-01-2025	Sandwich	50	14	Morning	2	bad	700
+27-03-2025	Coffee	30	40	Morning	0	No feedback	1200
+19-02-2025	Burger	40	36	Morning	2	bad	1440
+06-02-2025	Momos	35	5	Evening	4	good	175
+08-03-2025	Samosa	15	5	Morning	5	excellent	75
+14-02-2025	Tea	10	5	Morning	5	excellent	50
+09-01-2025	Coffee	30	14	Morning	2	bad	420
+25-02-2025	Burger	40	5	Morning	0	No feedback	200
+03-02-2025	Burger	40	26	Morning	2	bad	1040
+06-02-2025	Coffee	30	15	Morning	4	good	450
+21-01-2025	Burger	40	8	Morning	5	excellent	320
+26-03-2025	Noodles	60	5	Afternoon	5	excellent	300
+27-01-2025	Coffee	30	46	Morning	2	bad	1380
+20-02-2025	Sandwich	50	5	Morning	4	good	250
+19-04-2025	Burger	40	33	Morning	1	not fresh	1320
+04-04-2025	Burger	40	5	Morning	2	bad	200
+05-01-2025	Sandwich	50	14	Morning	4	good	700
+25-02-2025	Pizza	100	5	Aftertoon	4	good	500
+01-02-2025	Tea	10	5	Morning	2	bad	50
+03-01-2025	Noodles	60	16	Afternoon	5	excellent	960
+01-02-2025	Burger	40	28	Morning	5	excellent	1120
+04-02-2025	Sandwich	50	14	Morning	0	No feedback	700
+10-03-2025	Burger	40	5	Morning	1	not fresh	200
+07-02-2025	Coffee	30	5	Morning	0	No feedback	150
+28-01-2025	Coffee	30	41	Morning	5	excellent	1230
+29-01-2025	Burger	40	1	Morning	5	excellent	40
+31-03-2025	Momos	35	17	Evening	2	bad	595
+24-02-2025	Noodles	60	19	Afternoon	2	bad	1140
+29-03-2025	Pizza	100	6	Aftertoon	0	No feedback	600
+17-01-2025	Tea	10	14	Morning	2	bad	140
+18-03-2025	Tea	10	14	Morning	2	bad	140
+29-03-2025	Noodles	60	23	Afternoon	4	good	1380
+30-03-2025	Coffee	30	5	Morning	5	excellent	150
+09-04-2025	Noodles	60	5	Afternoon	4	good	300
+12-01-2025	Burger	40	14	Morning	4	good	560
+13-02-2025	Samosa	15	5	Morning	5	excellent	75
+02-03-2025	Samosa	15	5	Morning	0	No feedback	75
+12-01-2025	Coffee	30	42	Morning	2	bad	1260
+02-01-2025	Tea	10	5	Morning	4	good	50
+22-02-2025	Sandwich	50	5	Morning	5	excellent	250
+19-04-2025	Coffee	30	15	Morning	1	not fresh	450
+12-02-2025	Noodles	60	16	Afternoon	2	bad	960
+28-04-2025	Burger	40	26	Morning	0	No feedback	1040
+15-01-2025	Sandwich	50	5	Morning	2	bad	250
+13-04-2025	Momos	35	15	Evening	2	bad	525
+17-01-2025	Sandwich	50	14	Morning	2	bad	700
+09-02-2025	Sandwich	50	19	Morning	1	not fresh	950
+25-03-2025	Coffee	30	15	Morning	4	good	450
+28-01-2025	Noodles	60	16	Afternoon	4	good	960
+20-01-2025	Tea	10	43	Morning	2	bad	430
+06-03-2025	Tea	10	5	Morning	4	good	50
+24-04-2025	Burger	40	14	Morning	5	excellent	560
+09-03-2025	Momos	35	15	Evening	2	bad	525
+13-02-2025	Tea	10	5	Morning	1	not fresh	50
+18-04-2025	Momos	35	13	Evening	4	good	455
+11-02-2025	Tea	10	14	Morning	5	excellent	140
+08-04-2025	Pizza	100	5	Aftertoon	2	bad	500
+04-04-2025	Noodles	60	16	Afternoon	4	good	960
+14-03-2025	Samosa	15	16	Morning	0	No feedback	240
+10-03-2025	Noodles	60	16	Afternoon	0	No feedback	960
+16-01-2025	Sandwich	50	7	Morning	2	bad	350
+25-03-2025	Noodles	60	33	Afternoon	5	excellent	1980
+22-03-2025	Momos	35	12	Evening	0	No feedback	420
+02-04-2025	Coffee	30	5	Morning	4	good	150
+08-03-2025	Pizza	100	12	Aftertoon	4	good	1200
+08-02-2025	Noodles	60	40	Afternoon	2	bad	2400
+03-01-2025	Samosa	15	50	Morning	2	bad	750
+12-03-2025	Momos	35	15	Evening	2	bad	525
+17-03-2025	Noodles	60	41	Afternoon	0	No feedback	2460
+07-04-2025	Noodles	60	16	Afternoon	1	not fresh	960
+23-02-2025	Sandwich	50	14	Morning	5	excellent	700
+19-02-2025	Noodles	60	33	Afternoon	5	excellent	1980
+27-04-2025	Samosa	15	1	Morning	1	not fresh	15
+07-02-2025	Coffee	30	15	Morning	2	bad	450
+14-03-2025	Coffee	30	5	Morning	2	bad	150
+13-02-2025	Sandwich	50	5	Morning	0	No feedback	250
+05-02-2025	Coffee	30	15	Morning	1	not fresh	450
+20-01-2025	Samosa	15	49	Morning	2	bad	735
+12-04-2025	Pizza	100	12	Aftertoon	0	No feedback	1200
+05-03-2025	Coffee	30	15	Morning	4	good	450
+27-01-2025	Coffee	30	5	Morning	2	bad	150
+25-03-2025	Pizza	100	5	Aftertoon	0	No feedback	500
+21-02-2025	Momos	35	15	Evening	4	good	525
+22-04-2025	Burger	40	5	Morning	5	excellent	200
+15-02-2025	Pizza	100	12	Aftertoon	2	bad	1200
+19-01-2025	Pizza	100	12	Aftertoon	4	good	1200
+05-02-2025	Pizza	100	12	Aftertoon	4	good	1200
+08-04-2025	Coffee	30	45	Morning	1	not fresh	1350
+09-03-2025	Sandwich	50	5	Morning	4	good	250
+19-03-2025	Coffee	30	24	Morning	4	good	720
+17-03-2025	Pizza	100	33	Aftertoon	2	bad	3300
+04-04-2025	Sandwich	50	50	Morning	2	bad	2500
+19-04-2025	Samosa	15	16	Morning	0	No feedback	240
+18-03-2025	Sandwich	50	41	Morning	1	not fresh	2050
+21-04-2025	Pizza	100	12	Aftertoon	2	bad	1200
+02-01-2025	Momos	35	22	Evening	1	not fresh	770
+09-04-2025	Momos	35	9	Evening	2	bad	315
+07-04-2025	Momos	35	15	Evening	0	No feedback	525
+14-04-2025	Coffee	30	15	Morning	2	bad	450
+05-02-2025	Burger	40	14	Morning	4	good	560
+20-04-2025	Burger	40	5	Morning	1	not fresh	200
+15-01-2025	Burger	40	27	Morning	5	excellent	1080
+06-02-2025	Pizza	100	12	Aftertoon	5	excellent	1200
+07-01-2025	Momos	35	15	Evening	5	excellent	525
+04-01-2025	Tea	10	14	Morning	5	excellent	140
+06-02-2025	Momos	35	5	Evening	1	not fresh	175
+15-01-2025	Noodles	60	2	Afternoon	4	good	120
+28-02-2025	Burger	40	14	Morning	0	No feedback	560
+16-04-2025	Coffee	30	5	Morning	2	bad	150
+04-02-2025	Burger	40	14	Morning	5	excellent	560
+17-01-2025	Tea	10	14	Morning	0	No feedback	140
+15-04-2025	Noodles	60	49	Afternoon	2	bad	2940
+14-03-2025	Samosa	15	38	Morning	1	not fresh	570
+07-01-2025	Samosa	15	31	Morning	4	good	465
+25-02-2025	Pizza	100	34	Aftertoon	5	excellent	3400
+05-02-2025	Sandwich	50	14	Morning	1	not fresh	700
+16-01-2025	Burger	40	14	Morning	4	good	560
+11-02-2025	Tea	10	14	Morning	1	not fresh	140
+06-01-2025	Samosa	15	16	Morning	2	bad	240
+10-03-2025	Burger	40	14	Morning	2	bad	560
+08-03-2025	Sandwich	50	39	Morning	2	bad	1950
+01-01-2025	Tea	10	5	Morning	1	not fresh	50
+18-03-2025	Pizza	100	1	Aftertoon	4	good	100
+27-04-2025	Pizza	100	12	Aftertoon	1	not fresh	1200
+24-04-2025	Burger	40	14	Morning	4	good	560
+23-01-2025	Samosa	15	5	Morning	1	not fresh	75
+09-03-2025	Burger	40	35	Morning	2	bad	1400
+25-01-2025	Tea	10	41	Morning	2	bad	410
+14-01-2025	Tea	10	5	Morning	4	good	50
+02-02-2025	Momos	35	4	Evening	2	bad	140
+19-02-2025	Coffee	30	29	Morning	4	good	870
+23-03-2025	Burger	40	5	Morning	5	excellent	200
+02-02-2025	Noodles	60	5	Afternoon	2	bad	300
+28-02-2025	Noodles	60	5	Afternoon	2	bad	300
+13-02-2025	Noodles	60	29	Afternoon	0	No feedback	1740
+08-02-2025	Burger	40	5	Morning	2	bad	200
+02-02-2025	Burger	40	34	Morning	5	excellent	1360
+03-02-2025	Coffee	30	5	Morning	5	excellent	150
+10-01-2025	Momos	35	15	Evening	5	excellent	525
+04-03-2025	Burger	40	21	Morning	0	No feedback	840
+06-04-2025	Burger	40	15	Morning	4	good	600
+07-04-2025	Momos	35	5	Evening	4	good	175
+31-03-2025	Samosa	15	4	Morning	5	excellent	60
+10-02-2025	Coffee	30	46	Morning	5	excellent	1380
+24-04-2025	Sandwich	50	14	Morning	4	good	700
+09-01-2025	Noodles	60	23	Afternoon	5	excellent	1380
+16-04-2025	Coffee	30	5	Morning	1	not fresh	150
+20-04-2025	Noodles	60	5	Afternoon	4	good	300
+22-04-2025	Tea	10	5	Morning	4	good	50
+21-04-2025	Noodles	60	24	Afternoon	2	bad	1440
+07-04-2025	Samosa	15	16	Morning	0	No feedback	240
+03-01-2025	Burger	40	14	Morning	0	No feedback	560
+19-01-2025	Samosa	15	2	Morning	5	excellent	30
+18-04-2025	Tea	10	5	Morning	2	bad	50
+28-04-2025	Noodles	60	5	Afternoon	5	excellent	300
+03-02-2025	Burger	40	31	Morning	0	No feedback	1240
+16-03-2025	Noodles	60	17	Afternoon	5	excellent	1020
+16-03-2025	Pizza	100	12	Aftertoon	1	not fresh	1200
+05-01-2025	Noodles	60	16	Afternoon	2	bad	960
+14-04-2025	Tea	10	14	Morning	2	bad	140
+21-03-2025	Momos	35	37	Evening	4	good	1295
+15-03-2025	Sandwich	50	37	Morning	1	not fresh	1850
+18-04-2025	Noodles	60	11	Afternoon	1	not fresh	660
+02-02-2025	Momos	35	31	Evening	4	good	1085
+15-01-2025	Coffee	30	15	Morning	4	good	450
+05-02-2025	Samosa	15	16	Morning	1	not fresh	240
+14-01-2025	Noodles	60	16	Afternoon	0	No feedback	960
+16-02-2025	Momos	35	10	Evening	1	not fresh	350
+04-01-2025	Pizza	100	5	Aftertoon	0	No feedback	500
+26-02-2025	Coffee	30	5	Morning	5	excellent	150
+06-03-2025	Samosa	15	21	Morning	2	bad	315
+23-01-2025	Samosa	15	16	Morning	4	good	240
+11-03-2025	Burger	40	14	Morning	2	bad	560
+24-04-2025	Coffee	30	15	Morning	2	bad	450
+04-02-2025	Pizza	100	5	Aftertoon	5	excellent	500
+01-02-2025	Samosa	15	18	Morning	1	not fresh	270
+08-04-2025	Sandwich	50	14	Morning	0	No feedback	700
+27-02-2025	Coffee	30	15	Morning	4	good	450
+12-02-2025	Burger	40	14	Morning	4	good	560
+15-01-2025	Samosa	15	16	Morning	2	bad	240
+23-04-2025	Noodles	60	16	Afternoon	0	No feedback	960
+03-01-2025	Coffee	30	15	Morning	2	bad	450
+19-01-2025	Pizza	100	12	Aftertoon	5	excellent	1200
+28-04-2025	Burger	40	5	Morning	1	not fresh	200
+16-02-2025	Momos	35	5	Evening	5	excellent	175
+26-02-2025	Samosa	15	16	Morning	1	not fresh	240
+31-03-2025	Momos	35	16	Evening	2	bad	560
+19-03-2025	Tea	10	5	Morning	5	excellent	50
+19-03-2025	Coffee	30	21	Morning	2	bad	630
+27-01-2025	Noodles	60	24	Afternoon	1	not fresh	1440
+28-03-2025	Tea	10	5	Morning	2	bad	50
+11-04-2025	Samosa	15	43	Morning	2	bad	645
+12-03-2025	Tea	10	14	Morning	2	bad	140
+02-03-2025	Tea	10	2	Morning	0	No feedback	20
+15-01-2025	Burger	40	5	Morning	1	not fresh	200
+04-01-2025	Pizza	100	12	Aftertoon	1	not fresh	1200
+04-02-2025	Pizza	100	29	Aftertoon	4	good	2900
+24-04-2025	Tea	10	40	Morning	5	excellent	400
+10-04-2025	Coffee	30	5	Morning	4	good	150
+17-03-2025	Tea	10	5	Morning	5	excellent	50
+22-03-2025	Coffee	30	37	Morning	5	excellent	1110
+03-02-2025	Sandwich	50	49	Morning	5	excellent	2450
+26-03-2025	Sandwich	50	14	Morning	0	No feedback	700
+09-01-2025	Noodles	60	5	Afternoon	2	bad	300
+02-03-2025	Pizza	100	16	Aftertoon	4	good	1600
+23-01-2025	Burger	40	14	Morning	4	good	560
+24-01-2025	Tea	10	14	Morning	4	good	140
+01-04-2025	Sandwich	50	28	Morning	0	No feedback	1400
+01-01-2025	Pizza	100	12	Aftertoon	4	good	1200
+18-01-2025	Momos	35	45	Evening	4	good	1575
+29-04-2025	Samosa	15	16	Morning	4	good	240
+16-02-2025	Noodles	60	12	Afternoon	2	bad	720
+03-04-2025	Sandwich	50	25	Morning	5	excellent	1250
+15-02-2025	Tea	10	14	Morning	1	not fresh	140
+18-04-2025	Tea	10	24	Morning	4	good	240
+09-03-2025	Momos	35	23	Evening	2	bad	805
+07-02-2025	Noodles	60	5	Afternoon	4	good	300
+27-01-2025	Pizza	100	12	Aftertoon	5	excellent	1200
+09-04-2025	Momos	35	5	Evening	0	No feedback	175
+29-03-2025	Samosa	15	5	Morning	2	bad	75
+16-01-2025	Samosa	15	16	Morning	4	good	240
+09-03-2025	Sandwich	50	5	Morning	1	not fresh	250
+10-01-2025	Sandwich	50	5	Morning	5	excellent	250
+22-04-2025	Burger	40	14	Morning	2	bad	560
+10-01-2025	Tea	10	50	Morning	4	good	500
+01-05-2025	Burger	40	5	Morning	2	bad	200
+24-02-2025	Momos	35	15	Evening	1	not fresh	525
+19-03-2025	Momos	35	23	Evening	4	good	805
+13-02-2025	Momos	35	15	Evening	2	bad	525
+09-01-2025	Coffee	30	15	Morning	4	good	450
+14-01-2025	Coffee	30	37	Morning	0	No feedback	1110
+03-03-2025	Momos	35	15	Evening	2	bad	525
+28-03-2025	Samosa	15	29	Morning	4	good	435
+15-01-2025	Noodles	60	2	Afternoon	1	not fresh	120
