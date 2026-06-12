@@ -1,4 +1,4 @@
-#University Canteen food 2025(intractive dashboard creation using MS Excel)
+#University Canteen food 2025(intractive dashboard creation using PowerBI)
 
 project objective
 
