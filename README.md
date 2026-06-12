@@ -5,9 +5,14 @@ To analyze university canteen food sales data by cleaning and transforming raw d
 
 ## Questions(KPIs)
 -Which month sales high calculate?
+
 -Which month got highest sales and orders?
+
 -What is the total oredrs ?
+
 -What is average orders value and average ratings ?
+
 -Which food have high rating and sales ?
+
 -Which time the sales become increases and decreases?
 
