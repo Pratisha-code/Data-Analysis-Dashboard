@@ -1,2 +1,3 @@
-# Data-Analysis-Dashboard
-i developed a comprehensive project in Excel, creating multiple dashboards and tables to analyze the data. This process involved several stages, including data processing, data cleaning, and data visualization
+#University Canteen food 2025(intractive dashboard creation using MS Excel)
+##project objective
+To analyze university canteen food sales data by cleaning and transforming raw data to identify sales patterns, customer preferences, and operational trends
