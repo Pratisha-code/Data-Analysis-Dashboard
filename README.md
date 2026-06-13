@@ -16,11 +16,15 @@ To analyze university canteen food sales data by cleaning and transforming raw d
 
 -Which time the sales become increases and decreases?
 
-## process
+## Process
 - Verify the data for any missing values and anomallies, and sort out the same.
   
 - Clean the uncelaned data by the help of excel and handel the missimg values, negative numbers and blank spaces.
   
 - Apply the machine learning model for food recommendations and crated intractive dashboard.
 
-- Also in excel see the data formating by the helo of pivot table
+- Also in excel see the data formating by the helo of pivot table.
+
+  ## Dashboard
+  Screenshot <img width="1301" height="736" alt="Canteen_food_2025 Dashboard" src="https://github.com/user-attachments/assets/6e4f458e-a12b-4617-8a2a-37cdc6ecc667" />
+
